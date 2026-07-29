@@ -32,9 +32,13 @@
 - **Variables:** camelCase — `$repoOwner`, `$pageNumber`
 - **Parameters:** PascalCase — `param([string]$IssueTitle)`
 - **Classes:** PascalCase — `class GitHubIssue`, `class IssueFilter`
-- **Functions:** Approved PowerShell verb + PascalCase noun — `Get-GtIssue`, `New-GtIssue`, `Set-GtIssue`, `Remove-GtIssue`, `Invoke-GtIssueAction`
-- **Private functions:** same verb-noun convention, not exported — `Get-GtApiHeader`, `ConvertTo-GtIssueObject`
+- **Functions:** Approved PowerShell verb + PascalCase noun — `Get-GitHubIssue`, `New-GitHubIssue`, `Set-GitHubIssue`, `Remove-GitHubIssue`, `Invoke-GtIssueAction`
+- **Private functions:** same verb-noun convention, not exported — `Get-GitHubApiHeader`, `ConvertTo-GitHubIssueObject`
 - **Constants / enum values:** camelCase
+
+## Requirements
+
+- 
 
 ### Approved Verbs
 

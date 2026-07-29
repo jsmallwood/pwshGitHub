@@ -30,8 +30,11 @@ function Get-GitHubAllPages {
             
             $linkHeader = $responseHeaders['Link']
             $nextUri = $null
-            if ($linkHeader -match '<([^>]+)>;\s*rel="next"') {
-                $nextUri = $matches[1]
+            if ($null -ne $linkHeader) {
+                $match = [regex]::Match($linkHeader, '<([^>]+)>;\s*rel="next"')
+                if ($match.Success -and $match.Groups.Count -gt 1) {
+                    $nextUri = $match.Groups[1].Value
+                }
             }
             $currentUri = $nextUri
             $attempt = 0

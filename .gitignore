@@ -33,6 +33,10 @@ obj/
 # Built Visual Studio Code Extensions
 *.vsix
 
+# Claude Code
+.remember/*
+.claude/settings.local.json
+
 
 bin/
 obj/
